@@ -22,7 +22,7 @@ Change directory to your code folder (where you want your new app folder created
 
     cd ~/code
 
-Run maven with the archetype:create command like this:
+Run maven with the archetype:generate command like this:
 
     mvn archetype:generate -DgroupId=com.domain -DartifactId=myrelaxtest -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 

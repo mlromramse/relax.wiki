@@ -8,7 +8,6 @@ Clone the repository
 
     git clone https://github.com/mlromramse/relax.git
 
-_You can copy the link from the box just right of here._
 
 Enter the project folder
 

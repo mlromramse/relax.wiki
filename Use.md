@@ -20,7 +20,7 @@ In the console you will see this log message:
 
     INFO RelaxServer - The server is active and monitors port 8080
 
-Go to your we browser and go to the url `localhost:8080` and press enter. You will see the log message for the requests, yes requests since your browser request the icon for the page also behind the scenes.
+Go to your web browser and go to the url `localhost:8080`. In your console you will see the log message for the requests, yes requests since your browser request the icon for the page also behind the scenes.
 
 In your browser you will see a clickable file listing.
 

@@ -6,4 +6,6 @@ Create and/or go to a directory where you would like this project's directory to
 
 Clone the repository
 
-    git clone h
+    git clone https://github.com/mlromramse/relax.wiki.git
+
+_You can copy the link from the box just right of here._

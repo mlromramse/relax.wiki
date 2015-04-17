@@ -24,7 +24,7 @@ Go to your web browser and go to the url `localhost:8080`. In your console you w
 
 In your browser you will see a clickable file listing.
 
-This is a full blown REST server that is active here so be careful. Exposing this enables anyone with access to your machine via your ip to GET, PUT and DELETE files in the exposed folder hierarchy.
+> This is a full blown REST server that is active here so be careful. Exposing this enables anyone with access to your machine via your ip to GET, PUT and DELETE files in the exposed folder hierarchy.
 
 You can try this from your console if you have curl installed.
 

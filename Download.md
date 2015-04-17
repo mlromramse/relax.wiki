@@ -14,4 +14,4 @@ Enter the project folder
 
     cd relax
 
-[<< Return to the Prerequisites page](Prerequisites) . [Continue to the Build page >>](Build)
+[« Return to the Prerequisites page](Prerequisites) - [Home](Home) - [Continue to the Build page »](Build)

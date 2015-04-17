@@ -39,4 +39,4 @@ The package phase does the compile phase as well. The package phase can, dependi
 
 _The result will be a runnable jar in the target folder._
 
-[<< Return to the Download page](Download)  [Continue to the Test page >>](Test)
+[« Return to the Download page](Download) - [Home](Home) - [Continue to the Test page »](Test)

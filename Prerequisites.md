@@ -1,5 +1,3 @@
-## Prerequisites
-
 Here is a list of what you need to run this.
 
 * Git

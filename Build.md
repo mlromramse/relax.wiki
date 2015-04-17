@@ -38,3 +38,5 @@ The package phase does the compile phase as well. The package phase can, dependi
     mvn clean package shade:shade
 
 _The result will be a runnable jar in the target folder._
+
+[<< Return to the Download page](Download)  [Continue to the Test page >>](Test)

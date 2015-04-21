@@ -161,4 +161,4 @@ When this is done we can run the test from the console like this:
 
 If everything goes as expected the log in the console should have `BUILD SUCCESS` in the end somewhere.
 
-[« Return to the Use standalone page](Use) - [Home](Home)
+[« Return to the Use standalone page](Use Standalone) - [Home](Home)

@@ -38,4 +38,50 @@ It might be time to delete the file with this command in your console.
 
 If you refresh you web server once more you will find the file gone.
 
+
+
+### Create a very simple handler class
+
+Here you can read about the possibility to create a separate handler class and use that with the standalone version of Relax.
+
+##### Write the MyHandler.java file
+
+We first need a java file that we can compile. Write this file in the `lab/handler` folder relative to the relax jar.
+
+	package lab.handler;
+	
+	import se.romram.handler.RelaxHandler;
+	import se.romram.server.RelaxRequest;
+	import se.romram.server.RelaxResponse;
+	
+	public class MyHandler implements RelaxHandler {
+	
+		public boolean handle(RelaxRequest request, RelaxResponse response) {
+			response.respond(200, "Hello World!\n");
+			return true;
+		}
+	}
+
+##### Compile MyHandler.java to a java class file
+
+When compiling we need to point out the relax jar file so that our class can find the classes it imports, like this:
+
+	javac -cp ./relax-n.n.n.jar lab/handler/MyHandler.java
+
+_This results in a class file that is placed in the same directory as the java file. Although this is seldom a wanted place for it its OK for now._
+
+##### Run the relax jar and point out the newly created handler
+
+Like this:
+
+	java -jar relax-n.n.n.jar handlerClass=lab.handler.MyHandler
+
+_Remember that the lab folder must be in the same folder as the relax jar for this to work. Relax only searches for additional classes in its own folder._
+
+##### Try it out with curl
+
+	curl localhost:8081
+
+_You should get `Hello World!` back_
+
 [« Return to the Test page](Test) - [Home](Home) - [Continue to the Include in your project page »](Include)

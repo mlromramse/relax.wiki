@@ -12,4 +12,4 @@ To run only a specific test method, do this:
 
     mvn test -Dtest=RelaxServerTest#testGet
 
-[« Return to the Build page](Build) - [Home](Home) - [Continue to the Use standalone page »](Use) 
+[« Return to the Build page](Build) - [Home](Home) - [Continue to the Use standalone page »](Use Standalone) 

@@ -10,7 +10,7 @@ Welcome to the wiki of this project. Here you can find the information you need 
 
 [Test](Test) - Run the tests.
 
-[Use standalone](Use) - Run the jar standalone.
+[Use standalone](Use standalone) - Run the jar standalone.
 
 [Include in your project](Include) - Use it in your projects when you need a small web server or a web client.
 
